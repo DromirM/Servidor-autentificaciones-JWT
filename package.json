@@ -1,0 +1,24 @@
+{
+  "name": "node-js-user-auth",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch start-server.js"
+  },
+  "author": "Elias B",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "cookie-parser": "1.4.7",
+    "dotenv": "17.2.1",
+    "ejs": "3.1.10",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.2",
+    "morgan": "1.10.1",
+    "mssql": "11.0.1",
+    "tedious": "18.6.1",
+    "zod": "4.0.15"
+  }
+}
